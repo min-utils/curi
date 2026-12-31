@@ -1,0 +1,10 @@
+[package]
+name = "curi"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+clap_complete = "4.6.12"
+wl-clipboard-rs = "0.9"
